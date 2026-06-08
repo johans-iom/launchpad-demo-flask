@@ -38,9 +38,13 @@ def home():
     n = conn.execute("SELECT n FROM counter").fetchone()[0]
     conn.close()
     return (
-        f"<h1>Visits: {n}</h1>"
+        "<div style='font-family:system-ui;max-width:42rem;margin:3rem auto;text-align:center'>"
+        "<div style='background:#16a34a;color:#fff;padding:1rem;border-radius:.6rem;"
+        "font-weight:700;font-size:1.25rem'>🚀 Auto-deploy works! — build v2 (pushed 2026-06-08)</div>"
+        f"<h1 style='font-size:3.5rem;margin:1.5rem 0'>👀 Visits: {n}</h1>"
         f"<p>Stored in <code>{DB_PATH}</code>. Rebuild this app on Launchpad and the "
         f"count should keep climbing — if it resets to 1, persistence is broken.</p>"
+        "</div>"
     )
 
 
